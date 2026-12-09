@@ -38,7 +38,7 @@ Python 依赖可通过 `pip install -r requirements.txt` 安装。GPU 运行需�
 
 ### 主模型
 
-入口为 `main/run_CCCvelo.ipynb`，包含网络构建、模型训练、速度估计和机制可视化。原始 Cortex 数据可先通过 `main/0_preprocess_data.py` 和 `main/1_select_LRTG.R` 处理。
+入口为 `main/run_CCCvelo.ipynb`，包含网络构建、模型训练、速度估计和机制可视化。原始 Cortex 数据可先通过 `main/0_preprocess_data.ipynb` 和 `main/1_select_LRTG.R` 处理。
 
 ### 模拟实验
 
